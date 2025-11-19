@@ -1,5 +1,9 @@
 //Inicio
+
 /////////////////////////////////////////
+//Fase 1: MVP
+/////////////////////////////////////////
+
 //Function sumar
 function sumar(a,b) {
     return a + b; // Usamos return dentro de la funcion
